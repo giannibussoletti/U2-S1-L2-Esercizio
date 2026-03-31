@@ -1,11 +1,14 @@
 /* IMPOSTAZIONI GENERALI */
-
+html {
+  scroll-behavior: smooth;
+}
 body {
   font-family: Poppins, "Helvetica Neue", sans-serif;
   line-height: 1.6;
   padding: 15px;
-  background-image: url("../img/sfondo.png");
-  background-position: center center;
+  background-color: black;
+  /* background-image: url("../img/sfondo.png");
+  background-position: center center; */
 }
 
 * {
@@ -27,6 +30,9 @@ header {
   box-shadow: 0 3px 3px #444;
   margin-bottom: 1.5em;
   padding: 2em 1.5em;
+  position: sticky;
+  top: 0;
+  z-index: 2;
 }
 
 @media screen and (min-width: 800px) {
@@ -98,6 +104,7 @@ main {
 }
 
 section {
+  position: relative;
   background-color: #e3e3e3;
   padding: 1.5em 1em;
   margin-bottom: 2em;
@@ -105,7 +112,12 @@ section {
 }
 
 section h2 {
+  top: -25px;
+  left: 25px;
+  box-shadow: 1px 1px 1px 1px rgba(0, 0, 0, 0.546);
+  position: absolute;
   text-align: center;
+  text-transform: uppercase;
   color: #333;
   font-size: 1.4rem;
   margin-bottom: 1.7rem;
@@ -122,6 +134,26 @@ h1 {
   font-weight: bold;
   letter-spacing: -0.03em;
   margin-bottom: 0.7em;
+}
+
+.clearfix h1 span {
+  position: relative;
+  white-space: nowrap;
+}
+
+.clearfix h1 img {
+  position: absolute;
+  opacity: 0.5;
+  scale: 1.2;
+  top: 82%;
+  right: 6%;
+}
+
+@media screen and (min-width: 700px) {
+  .clearfix h1 img {
+    scale: 1.4;
+    right: 15%;
+  }
 }
 
 p,
@@ -183,6 +215,7 @@ h1 + p {
 }
 
 .imgLeft {
+  float: left;
   margin-right: 20px;
   border: 4px solid #00a0c6;
   outline: 4px solid #a02571;
@@ -307,10 +340,19 @@ aside h2 {
   margin-bottom: 1em;
 }
 aside div {
+  position: relative;
   background-color: #e3e3e3;
   border: 1px solid #c3c3c3;
   margin-bottom: 1em;
   padding: 1em;
+}
+
+.fas.fa-tag {
+  position: absolute;
+  top: 35px;
+  right: 35px;
+  scale: 3.5;
+  opacity: 0.1;
 }
 
 @media screen and (min-width: 1200px) {
@@ -384,5 +426,44 @@ footer a {
   .social,
   .toTop {
     display: none;
+  }
+}
+
+.bottom-document {
+  position: relative;
+  text-align: center;
+}
+
+.background-icon {
+  margin: 2em;
+  right: 0;
+  scale: 1.5;
+  background-color: rgba(255, 255, 255, 0.393);
+  display: inline-block;
+  border: 2px solid white;
+  border-radius: 6px;
+  padding: 5px 5px 0;
+  backdrop-filter: blur(5px);
+}
+.background-icon img {
+  width: 20px;
+  height: 20px;
+}
+
+@media screen and (min-width: 700px) {
+  .bottom-document {
+    bottom: 3em;
+  }
+
+  .background-icon {
+    margin: 0 1em;
+    position: absolute;
+  }
+
+  .background-icon:nth-child(1) {
+    bottom: 2em;
+  }
+  .background-icon:nth-child(2) {
+    bottom: 6.2em;
   }
 }
