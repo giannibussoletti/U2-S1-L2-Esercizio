@@ -6,9 +6,8 @@ body {
   font-family: Poppins, "Helvetica Neue", sans-serif;
   line-height: 1.6;
   padding: 15px;
-  background-color: black;
-  /* background-image: url("../img/sfondo.png");
-  background-position: center center; */
+  background-image: url("../img/sfondo.png");
+  background-position: center center;
 }
 
 * {
@@ -437,7 +436,7 @@ footer a {
   scale: 1.5;
   background-color: rgba(255, 255, 255, 0.393);
   display: inline-block;
-  border: 2px solid white;
+  border: 2px solid;
   border-radius: 6px;
   padding: 5px 5px 0;
   backdrop-filter: blur(5px);
@@ -447,6 +446,10 @@ footer a {
   height: 20px;
 }
 
+#calendar,
+#plus {
+  border-color: #3c6ac9;
+}
 #calendar {
   bottom: 9em;
 }
@@ -455,6 +458,7 @@ footer a {
 }
 #back-to-top {
   bottom: 1em;
+  border-color: #a02571;
 }
 
 @media screen and (min-width: 700px) {
